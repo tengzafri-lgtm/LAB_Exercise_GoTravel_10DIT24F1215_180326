@@ -1,0 +1,78 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+
+.navbar {
+    background-color: #0d6efd !important;
+}
+
+.navbar .nav-link {
+    color: white !important;
+    margin-right: 10px;
+}
+
+.navbar .nav-link:hover {
+    text-decoration: underline;
+}
+
+.navbar .nav-link.active {
+    font-weight: bold;
+    border-bottom: 2px solid white;
+}
+
+
+.login-card {
+    border-radius: 15px;
+}
+
+
+.profile-card {
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.profile-card:hover {
+    transform: scale(1.05);
+}
+
+
+.carousel img {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+input, select {
+    border-radius: 8px !important;
+}
+
+
+.form-range {
+    cursor: pointer;
+}
+
+
+.btn-primary {
+    border-radius: 10px;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+
+@media (max-width: 768px) {
+    .carousel img {
+        height: 250px;
+    }
+}
